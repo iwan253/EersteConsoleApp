@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-   internal class Opdracht4
+   internal class Opdracht_4
     {
     
     public void Start()

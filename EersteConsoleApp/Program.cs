@@ -12,7 +12,7 @@ namespace EersteConsoleApp
         static void Main(string[] args)
         {
 
-            new Opdracht4().Start();
+            new Opdracht_4().Start();
         }
     }
 }
