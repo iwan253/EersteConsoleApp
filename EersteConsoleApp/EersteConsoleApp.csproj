@@ -44,7 +44,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Opdrachten\Opdracht 4.cs" />
-    <Compile Include="Opdrachten\Oprdracht 3.cs" />
+    <Compile Include="Opdrachten\Opdracht 3.cs" />
     <Compile Include="Opdrachten\Opdracht 1.cs" />
     <Compile Include="Opdrachten\Opdracht 2.cs" />
     <Compile Include="Opdrachten\list.cs" />
