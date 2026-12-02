@@ -36,7 +36,7 @@ internal class Opdracht_2
             switch (kamer)
             {
                 case "gang":
-                    Console.WriteLine($"Woonkamer |Achtertuin | Trap | Slaapkamer\n");
+                    Console.WriteLine($"Woonkamer |Achtertuin | Trap | Slaapkamer | waskamer \n");
                     break;
 
                 case "woonkamer":
